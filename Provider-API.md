@@ -38,7 +38,7 @@ module.exports = {
             }
           },
           {
-            range: [[0, 0], [0, 4]],
+            range: [[1, 0], [1, 4]],
             source: {
               filePath: '/tmp/test.txt'
             }
