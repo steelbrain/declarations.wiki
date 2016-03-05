@@ -62,7 +62,7 @@ export type Provider = {
 
 export type Declaration = {
   range: Range,
-  source: Declaration$Source | (() => Promise<Declaration$Source>)
+  source: Declaration$Source | (() =>  Declaration$Source) | (() => Promise<Declaration$Source>)
 }
 
 export type Declaration$Source = {
