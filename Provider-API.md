@@ -49,3 +49,24 @@ module.exports = {
   }
 }
 ```
+
+#### Types
+
+These are the types in flow format that are expected in this package
+
+```js
+export type Provider = {
+  grammarScopes: Array<string>,
+  getDeclarations: ((params: {textEditor: TextEditor, visibleRange: Range}) => Array<Declaration>)
+}
+
+export type Declaration = {
+  range: Range,
+  source: Declaration$Source | (() => Promise<Declaration$Source>)
+}
+
+export type Declaration$Source = {
+  filePath: string,
+  position: Point
+}
+```
