@@ -67,6 +67,6 @@ export type Declaration = {
 
 export type Declaration$Source = {
   filePath: string,
-  position: Point
+  position?: Point
 }
 ```
